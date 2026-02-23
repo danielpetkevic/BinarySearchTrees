@@ -1,0 +1,20 @@
+{
+  "name": "12_binarysearchtree",
+  "version": "1.0.0",
+  "description": "",
+  "main": "bst.js",
+  "scripts": {
+    "test": "jest",
+    "watch": "jest --watch *.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@babel/preset-env": "^7.29.0",
+    "jest": "^30.2.0"
+  },
+  "overrides": {
+    "minimatch": "^10.2.1"
+  }
+}
